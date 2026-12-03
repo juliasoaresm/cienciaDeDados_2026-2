@@ -116,4 +116,8 @@ print("\nLEFT JOIN:")
 print(left_join_df)
 
 # Fechar conexão
+<<<<<<< HEAD
 conn.close()
+=======
+conn.close()
+>>>>>>> eb2690753244eb72933201c7d48245b71e646c7b
